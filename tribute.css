@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #eee;
+}
+
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 30px;
+    border-left: 6px solid #00ff99;
+}
+
+h1 {
+    color: #f4c542;
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    color: #00e6e6;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    border-radius: 12px;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.quote {
+    margin-top: 20px;
+    font-style: italic;
+    color: #00ffcc;
+    text-align: center;
+}
